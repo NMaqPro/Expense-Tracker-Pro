@@ -1,0 +1,4 @@
+id,date,category,amount,description,recurring,frequency
+57cfcd3c-dc8e-4e91-aa15-160bd8f863f1,2025-11-15,Rent,5000.0,,Yes,Monthly
+33a621d1-b750-400f-8297-4d41caf85318,2025-11-15,Groceries,500.0,,Yes,Monthly
+a537e9c1-df86-4000-84ea-9a76333a4996,2025-11-15,Entertainment,200.0,,No,
